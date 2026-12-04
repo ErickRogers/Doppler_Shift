@@ -1,5 +1,7 @@
 %% Mon Dec  8 04:38:24 PM CST 2025
-
+%% Purpose: Take the Doppler Shift results (still with individual records, organized into files,
+%%              one file per U10 bin) and put together, do the final QC, save a .mat file, 
+%%              and make a simple plot.
 clear
 
 U10=1:30; % I use 4:25 in call_Doppler_shift_Spotter_*.m
